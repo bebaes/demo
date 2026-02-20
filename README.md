@@ -1,2 +1,2 @@
 # demo
-demo created on remote repo
+demo was created on remote repo
